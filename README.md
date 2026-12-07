@@ -13,7 +13,7 @@
 
 ## Hi, I'm Benjamin
 
-I've built XR experiences since 2018, when I made a HoloLens app to train industrial bearing assembly. Today I teach Android with Kotlin and Jetpack Compose at Tecsup, build **XRLabs**, a VR training simulator for mining that is moving from Unity to Android XR, and publish what I learn as open codelabs in Spanish.
+I've built XR experiences since 2018, when I made a HoloLens app to train industrial bearing assembly, and I graduated in Systems Engineering from UTP in 2025. Today I teach Android with Kotlin and Jetpack Compose at Tecsup, build **XRLabs**, a VR training simulator for mining that is moving from Unity to Android XR, and publish what I learn as open codelabs in Spanish.
 
 <p align="center">
   <img src="assets/xrlabs-broca.gif" width="49%" alt="XRLabs running on a Galaxy XR: a trainee picks up and inspects a mining drill bit with hand tracking.">
@@ -28,11 +28,20 @@ I've built XR experiences since 2018, when I made a HoloLens app to train indust
 
 ### What I'm working on
 
+- **[Knack](https://github.com/Me7aBen/knack)**, my entry to the Kotlin Multiplatform Contest: hands-on practice for real procedures on Android, iOS, desktop and Android XR.
 - Learning and documenting Jetpack XR (SceneCore, ARCore for Jetpack XR, Compose for XR) on a Galaxy XR, in Spanish.
 - Migrating XRLabs from Quest 3 to Android XR with OpenXR.
 - Teaching applied AI (Gemini, agents) to professionals at Tecsup.
 
 ## Projects
+
+<p align="center">
+  <a href="https://github.com/Me7aBen/knack"><img src="assets/knack.jpg" width="100%" alt="Knack on an Android phone (the RJ45 bench), on an iPhone (the 3D dengue mosquito) and on a Galaxy XR headset (the mosquito placed in the room)."></a>
+</p>
+
+### [Knack](https://github.com/Me7aBen/knack)
+
+Practice hands-on procedures before doing them for real: crimp an RJ45 cable, stop dengue at home, spot a digital scam. One Kotlin Multiplatform project with Compose Multiplatform on Android, iOS, desktop and Android XR, with 89 % of the code shared. It works offline, and a teacher can run a live class over local Wi-Fi and export the grades. Built for the Kotlin Multiplatform Contest.
 
 <table>
   <tr>
@@ -97,4 +106,4 @@ More on GitHub: [PomodoroTec V2](https://github.com/Me7aBen/PomodoroTec-V2) (Kot
 
 ## En español
 
-Soy docente de Android en Tecsup Arequipa, organizador de GDG Arequipa y desarrollo experiencias XR desde 2018. Publico codelabs abiertos en español sobre Android, Android XR y Gemini en [me7aben.github.io/gdg-codelabs](https://me7aben.github.io/gdg-codelabs/), y el resto de mi trabajo está en [xrlabs.lat](https://xrlabs.lat/es).
+Egresé de Ingeniería de Sistemas en la UTP (2025). Soy docente de Android en Tecsup Arequipa, organizador de GDG Arequipa y desarrollo experiencias XR desde 2018. Mi proyecto más reciente es [Knack](https://github.com/Me7aBen/knack), para el concurso de Kotlin Multiplatform. Publico codelabs abiertos en español sobre Android, Android XR y Gemini en [me7aben.github.io/gdg-codelabs](https://me7aben.github.io/gdg-codelabs/), y el resto de mi trabajo está en [xrlabs.lat](https://xrlabs.lat/es).
